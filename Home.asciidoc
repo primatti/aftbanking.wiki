@@ -2,7 +2,7 @@
 
 |========
 |№ |API |Path |Documentation
-|1 |ATM |/atm |https://app.swaggerhub.com/apis-docs/primatti/ATM
-|2 |Branch |/branch |https://app.swaggerhub.com/apis-docs/primatti/Branches
+|1 |ATM |/atms |https://app.swaggerhub.com/apis-docs/primatti/ATM
+|2 |Branches |/branch |https://app.swaggerhub.com/apis-docs/primatti/Branches
 |3 |POS |/pos |https://app.swaggerhub.com/apis-docs/primatti/POS
 |========
