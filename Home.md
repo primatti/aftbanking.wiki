@@ -1,3 +1,5 @@
-Получение информации об отделениях и филиалах банка Получение списка отделений и филиалов банка
+Список АПИ:
 
-https://app.swaggerhub.com/apis-docs/primatti/ATM/v0.1
+1 | ATM | https://app.swaggerhub.com/apis-docs/primatti/ATM
+2 | Branch | https://app.swaggerhub.com/apis-docs/primatti/Branches
+3 | POS | https://app.swaggerhub.com/apis-docs/primatti/POS
