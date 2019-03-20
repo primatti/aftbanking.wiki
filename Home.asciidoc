@@ -1,5 +1,19 @@
-Список АПИ:
+### Список АПИ:
 
-| 1 | ATM | https://app.swaggerhub.com/apis-docs/primatti/ATM
-| 2 | Branch | https://app.swaggerhub.com/apis-docs/primatti/Branches
-| 3 | POS | https://app.swaggerhub.com/apis-docs/primatti/POS
+|1 |ATM |https://app.swaggerhub.com/apis-docs/primatti/ATM
+|2 |Branch |https://app.swaggerhub.com/apis-docs/primatti/Branches
+|3 |POS |https://app.swaggerhub.com/apis-docs/primatti/POS
+
+Код| Описание |Fatal*
+---|----------|------
+0|Успех	|
+5|Неверные данные в параметрах запроса|+
+13|Сервер занят, повторите запрос позже|-
+78|Недопустимая операция|+
+150|Ошибка авторизации|+
+152|Не подключен или отключен протокол|-
+155|Данный идентификатор провайдера ([API ID](#auth_param)) заблокирован|+
+210|Счет не найден|+
+215|Счет с таким bill_id уже существует|+
+241|Сумма слишком мала|+
+242|Сумма слишком велика, или сумма, переданная в запросе возврата средств, превышает сумму самого счета либо сумму счета, оставшуюся после предыдущих возвратов|+
